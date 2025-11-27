@@ -1,0 +1,15 @@
+D:\Downloads\RobotControllerSolution (1)\RobotControllerApp\obj\Debug\net8.0\RobotControllerApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Downloads\RobotControllerSolution (1)\RobotControllerApp\obj\Debug\net8.0\RobotControllerApp.AssemblyInfoInputs.cache
+D:\Downloads\RobotControllerSolution (1)\RobotControllerApp\obj\Debug\net8.0\RobotControllerApp.AssemblyInfo.cs
+D:\Downloads\RobotControllerSolution (1)\RobotControllerApp\obj\Debug\net8.0\RobotControllerApp.csproj.CoreCompileInputs.cache
+D:\Downloads\RobotControllerSolution (1)\RobotControllerApp\bin\Debug\net8.0\behaviors.json
+D:\Downloads\RobotControllerSolution (1)\RobotControllerApp\bin\Debug\net8.0\RobotControllerApp.exe
+D:\Downloads\RobotControllerSolution (1)\RobotControllerApp\bin\Debug\net8.0\RobotControllerApp.deps.json
+D:\Downloads\RobotControllerSolution (1)\RobotControllerApp\bin\Debug\net8.0\RobotControllerApp.runtimeconfig.json
+D:\Downloads\RobotControllerSolution (1)\RobotControllerApp\bin\Debug\net8.0\RobotControllerApp.dll
+D:\Downloads\RobotControllerSolution (1)\RobotControllerApp\bin\Debug\net8.0\RobotControllerApp.pdb
+D:\Downloads\RobotControllerSolution (1)\RobotControllerApp\obj\Debug\net8.0\RobotControllerApp.dll
+D:\Downloads\RobotControllerSolution (1)\RobotControllerApp\obj\Debug\net8.0\refint\RobotControllerApp.dll
+D:\Downloads\RobotControllerSolution (1)\RobotControllerApp\obj\Debug\net8.0\RobotControllerApp.pdb
+D:\Downloads\RobotControllerSolution (1)\RobotControllerApp\obj\Debug\net8.0\RobotControllerApp.genruntimeconfig.cache
+D:\Downloads\RobotControllerSolution (1)\RobotControllerApp\obj\Debug\net8.0\ref\RobotControllerApp.dll

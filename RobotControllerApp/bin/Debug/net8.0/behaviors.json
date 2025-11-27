@@ -1,0 +1,12 @@
+{
+  "Basic": {
+    "Rock": "Block",
+    "Hole": "Teleport",
+    "Spinner": "Rotate"
+  },
+  "Heavy": {
+    "Rock": "Crush",
+    "Hole": "Ignore",
+    "Spinner": "Ignore"
+  }
+}
